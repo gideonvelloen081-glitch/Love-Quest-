@@ -1,0 +1,12 @@
+{
+  "name": "LOVE QUEST Couples Game",
+  "short_name": "LOVE QUEST",
+  "description": "A romantic 150-space couples board game for two players.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12091f",
+  "theme_color": "#170d2b",
+  "categories": ["games", "entertainment"]
+}
